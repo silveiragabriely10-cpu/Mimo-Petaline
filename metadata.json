@@ -1,0 +1,6 @@
+{
+  "name": "MimoStickers",
+  "description": "Estúdio criativo em tons pastéis para montar cartelas de adesivos físicos e digitais com ilustrações próprias, corte automático, bordas personalizadas, camadas, biblioteca editável e exportação em alta qualidade (PNG, PDF e pacote digital individual).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

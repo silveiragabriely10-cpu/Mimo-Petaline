@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', 'Nunito', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #F6F2FA;
+    color: #2B2338;
+    overflow: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    font-variation-settings: "SOFT" 65, "WONK" 0;
+  }
+
+  .font-mono-nums {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Soft lilac studio drafting desk */
+.studio-desk-bg {
+  background-color: #EFEBF6;
+  background-image: radial-gradient(#D5C9E8 1.15px, transparent 1.15px);
+  background-size: 20px 20px;
+}
+
+/* Crisp checkerboard for transparent sheets & PNG cutouts */
+.checkerboard-bg {
+  background-color: #FFFFFF;
+  background-image:
+    linear-gradient(45deg, #F0EBF8 25%, transparent 25%),
+    linear-gradient(-45deg, #F0EBF8 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #F0EBF8 75%),
+    linear-gradient(-45deg, transparent 75%, #F0EBF8 75%);
+  background-size: 14px 14px;
+  background-position: 0 0, 0 7px, 7px -7px, -7px 0px;
+}
+
+/* Subtle lilac studio scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D6CBE8;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #BDAAD9;
+}
+
+/* Precision range sliders in signature lilac-plum */
+input[type="range"] {
+  accent-color: #6D4C96;
+  height: 5px;
+}
